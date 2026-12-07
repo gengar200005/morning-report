@@ -1,16 +1,16 @@
 {
-  "date": "20261205",
+  "date": "20261208",
   "indices": {
     "코스피": {
-      "close": NaN,
-      "chg": NaN,
-      "pct": NaN,
+      "close": 5241.55,
+      "chg": -276.72,
+      "pct": -5.01,
       "source": "KIS"
     },
     "코스닥": {
-      "close": NaN,
-      "chg": NaN,
-      "pct": NaN,
+      "close": 711.39,
+      "chg": -44.74,
+      "pct": -5.92,
       "source": "KIS"
     }
   }
